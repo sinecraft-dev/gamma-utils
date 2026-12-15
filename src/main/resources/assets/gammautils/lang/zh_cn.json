@@ -207,5 +207,7 @@
 
     "effect.gammautils.bright": "高伽马",
     "effect.gammautils.dim": "低伽马",
-    "effect.gammautils.night_vision": "夜视"
+    "effect.gammautils.night_vision": "夜视",
+    "text.gammautils.message.dynamicGammaEnabled": "恢复动态伽马值",
+    "text.gammautils.message.dynamicGammaDisabled": "暂停动态伽马值"
 }

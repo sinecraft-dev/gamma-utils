@@ -1,6 +1,6 @@
 {
-    "key.category.gammautils.gamma": "Gamma Utils - Gamma",
-    "key.category.gammautils.nightvision": "Gamma Utils - Night Vision",
+    "key.category.gammautils.gamma": "Gamma Utils - 伽马值",
+    "key.category.gammautils.nightvision": "Gamma Utils - 夜视",
     "key.gammautils.gammaToggle": "切换伽马值",
     "key.gammautils.increaseGamma": "增加伽马值",
     "key.gammautils.decreaseGamma": "减少伽马值",
@@ -209,5 +209,9 @@
 
     "effect.gammautils.bright": "高伽马值",
     "effect.gammautils.dim": "低伽马值",
-    "effect.gammautils.night_vision": "夜视"
+    "effect.gammautils.night_vision": "夜视",
+    "text.autoconfig.gammautils.option.nightVision.useVanillaIcon": "使用原版图标",
+    "text.autoconfig.gammautils.option.nightVision.useVanillaIcon.@Tooltip": "本模组提供专属夜视图标，\n以便与原版图标区分。\n如果你更希望使用原版图标，\n请启用此选项。",
+    "text.gammautils.message.dynamicGammaEnabled": "恢复动态伽马值",
+    "text.gammautils.message.dynamicGammaDisabled": "暂停动态伽马值"
 }

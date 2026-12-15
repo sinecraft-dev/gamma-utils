@@ -52,5 +52,7 @@
     "text.gamma_utils.message.nightvision.disabled": "夜视：已禁用",
 
     "effect.gammautils.bright": "高伽马",
-    "effect.gammautils.dim": "低伽马"
+    "effect.gammautils.dim": "低伽马",
+    "text.autoconfig.gamma_utils.option.advancedOptions.showNightVisionIcon": "显示夜视图标",
+    "text.autoconfig.gamma_utils.option.advancedOptions.showNightVisionIcon.@Tooltip": "像真正的状态效果一样，在右上角显示夜视图标"
 }
